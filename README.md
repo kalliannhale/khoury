@@ -4,7 +4,7 @@ This repository contains projects and assignments completed in Fall 2025 for CS6
 
 # Instructors:
 - Yvonne Coady
-- 
+- Jingying Chen
 
 ## 📚 Course Projects
 
